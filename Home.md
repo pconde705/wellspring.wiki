@@ -1,5 +1,9 @@
 Welcome to the wellspring wiki!
 
-[MVP List](vdvdvd)
-[Schema](vdvdvd)
-[Schema](vdvdvd)
+
+* [MVP List](mvp-list)
+* [Schema](schema)
+* [Routes](routes)
+* [Sample State](sample-state)
+* [Component Hierarchy](component-hierarchy)
+* [Wireframes](wireframes)
