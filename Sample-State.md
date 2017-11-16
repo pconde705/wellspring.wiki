@@ -48,7 +48,6 @@ Sample State
           },
           errors: {
             login: ["Incorrect username/password combination"],
-            ProjectForm: ["Project title cannot be blank"],
+            ProjectForm: ["Project title cannot be blank", "Project body cannot be blank", "Project pledge cannot be blank"],
           },
         }
-
