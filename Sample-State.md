@@ -1,6 +1,6 @@
 Sample State
 
-{
+`{
   entities: {
     Projects: {
       1: {
@@ -51,3 +51,4 @@ Sample State
     ProjectForm: ["Project title cannot be blank"],
   },
 }
+`
