@@ -1,3 +1,3 @@
 # Wireframes
 
-[WireFrames](https://imgur.com/a/dYjtY)
+![](https://imgur.com/a/dYjtY)
