@@ -17,7 +17,7 @@ Navbar
 * **Create new Project**, Users can create projects providing a title, description, category, and backer rewards
 * **Sign Up/Log Out**, Users can create an account, or log in, which is required to be a backer
 
-Sign In/LogIn
+Sign up/Log in
 * **Single Form**, clicking on a button next to 'log in', will allow users to sign up instead
 
 Dashboard
