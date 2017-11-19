@@ -1,3 +1,3 @@
 # Wireframes
 
-![The wireframes](https://imgur.com/a/dYjtY)
+![Lok](https://imgur.com/a/dYjtY.png)
