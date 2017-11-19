@@ -26,3 +26,7 @@
   * ProjectContainer
   * RewardItem
 
+## Create New Page
+* Route /#/projects/new
+* State: project, money
+* Components: projectForm
