@@ -16,7 +16,6 @@ Backend Routes
 * POST /api/projects - creates a project
 * PATCH /api/projects/:id - edit a project
 * DELETE /api/projects/:id - remove a project
-* likes
 
 * POST /api/backers - Be a Backer (with money)
 * GET /api/backers - Number of backers (with money)
