@@ -3,9 +3,9 @@
 ## users
 | column name   | data type     |details|
 | ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | not null |
-| col 2 is      | centered      |   not null |
-| zebra stripes | are neat      |   not null |
+| id      | integer | not null |
+| username      | string      |   not null |
+| email | string      |   not null |
 
 
 ## projects
