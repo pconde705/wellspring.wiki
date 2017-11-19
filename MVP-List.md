@@ -2,10 +2,10 @@
 
 WellSpring, a kickstarter clone, is a crowdfunding platform that allows users to create projects they wish to see become a reality. Through the help of the WellSpring-community-at-large, users can support a project via any amount they choose, optionally receiving awards depending on the amount given. 
 
-**1. User Account Creation, Log in/Sign up**
-**2. A Production ReadME**
-**3. Hosting on Heroku**
-**4. App**, featuring items such as...
+1. **User Account Creation, Log in/Sign up**
+2. **A Production ReadME**
+3. **Hosting on Heroku**
+4. **App**, featuring items such as...
 * NavBar
 * Backer Stats
 * Interactive Category of Projects (with example projects shown)
