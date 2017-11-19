@@ -31,7 +31,7 @@
 * State: project, money
 * Components: projectForm
 
-## Edit New Page
+## Edit Page
 * Route /#/projects/projectId/edit
 * State: project, money
 * Components: projectForm
