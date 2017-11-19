@@ -3,7 +3,6 @@ Frontend Routes
 * /login
 * /signup
 * /root - project feed, homepage, list of projects and categories
-* /users/:userId - user profile
 * /projects/new - create a project
 * /projects/:projectId - project show view
 * /projects/:projectId/edit - update a project
