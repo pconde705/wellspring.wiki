@@ -20,7 +20,7 @@
   * State: errors.login
 
 ## Show Page
-* Route: /#/projectId
+* Route: /#/projects/projectId
 * State: project, backers, money, 
 * Components:
   * ProjectContainer
@@ -28,5 +28,10 @@
 
 ## Create New Page
 * Route /#/projects/new
+* State: project, money
+* Components: projectForm
+
+## Edit New Page
+* Route /#/projects/projectId/edit
 * State: project, money
 * Components: projectForm
