@@ -1,3 +1,3 @@
 # Wireframes
 
-![Home Page](https://imgur.com/owmDSmO)
+![Home Page](https://imgur.com/owmDSmO.png)
