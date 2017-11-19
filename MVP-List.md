@@ -3,10 +3,9 @@ MVP List
 App
 * NavBar
 * Backer Stats
-* Types of Projects
-* Recommendations
+* Interactive Category of Projects
+* Projects
 * Quotes
-* Site's Favorites
 * Footer
 
 Navbar
@@ -23,5 +22,5 @@ Dashboard
 
 Show Page
 * About
-* Rewards section
-* Backer Stats 
+* Rewards tiers
+* Project Stats/goals
