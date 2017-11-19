@@ -14,4 +14,9 @@
 * Start a Project
 * Explore (all projects)
 
-
+## 
+* Navbar
+* Project Info
+  * Title, image, description
+* Backer Rewards
+  * Separate rewards based on monetary amount
