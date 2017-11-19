@@ -3,25 +3,37 @@
 ## users
 | column name   | data type     |details|
 | ------------- |:-------------:| -----:|
-| id      | integer | not null |
-| username      | string      |   not null |
-| email | string      |   not null |
+| id            | integer       | not null |
+| username      | string        | not null |
+| email         | string        | not null |
+| password_digest| string       | not null |
+| session_token  | string       | not null |
+| created_at     | datetime     | not null |
+| updated_at     | datetime     | not null |
 
 
 ## projects
-| Tables        | Are           | Cool  |
+| column name   | data type     |details|
 | ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| id            | integer       | not null |
+| username      | string        | not null |
+| email         | string        | not null |
+| password_digest| string       | not null |
+| session_token  | string       | not null |
+| created_at     | datetime     | not null |
+| updated_at     | datetime     | not null |
 
 
 ## backers
-| Tables        | Are           | Cool  |
+| column name   | data type     |details|
 | ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| id            | integer       | not null |
+| username      | string        | not null |
+| email         | string        | not null |
+| password_digest| string       | not null |
+| session_token  | string       | not null |
+| created_at     | datetime     | not null |
+| updated_at     | datetime     | not null |
 
 
 ## 
