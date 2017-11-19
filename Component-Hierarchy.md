@@ -1,12 +1,12 @@
 # Component Hierarchy
 
 ## Main Page
+* Route: /#/
 * Navbar
 * Backer Stats
 * Projects View
   * Project Categories
   * Project Examples
-
 
 ## Navbar
 * Sign in
@@ -14,9 +14,15 @@
 * Start a Project
 * Explore (all projects)
 
-## 
-* Navbar
-* Project Info
-  * Title, image, description
-* Backer Rewards
-  * Separate rewards based on monetary amount
+## Sign in
+* SessionFormContainer + SessionForm
+  * Route: /#/login and /#/signup
+  * State: errors.login
+
+## Show Page
+* Route: /#/projectId
+* State: project, backers, money, 
+* Components:
+  * ProjectContainer
+  * RewardItem
+
