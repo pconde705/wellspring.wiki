@@ -4,8 +4,8 @@
 * Navbar
 * Backer Stats
 * Projects View
-* * Project Categories
-* * Project Examples
+  * Project Categories
+  * Project Examples
 
 
 ## Navbar
