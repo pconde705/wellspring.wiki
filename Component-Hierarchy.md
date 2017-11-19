@@ -11,3 +11,7 @@
 ## Navbar
 * Sign in
 * Search
+* Start a Project
+* Explore (all projects)
+
+
