@@ -18,20 +18,20 @@
 | id            | integer       | not null, primary key | |
 | title      | string        | not null |
 | category      | string        | not null |
+| image_url     | string        | not null |
 | description         | body        | not null |
 | goal | integer       | not null |
+| money_raised | integer       | not null |
 | backers  | integer       | not null |
 | created_at     | datetime     | not null |
 | updated_at     | datetime     | not null |
 
 
-## backers
+## project_backers
 | column name   | data type     |details|
 | ------------- |:-------------:| -----:|
 | id            | integer       | not null, primary key | |
-| username      | string        | not null |
-| email         | string        | not null |
-| project_id    | integer       | not null |
+| project_id      | integer        | not null |
+| user_id         | integer        | not null |
 | created_at     | datetime     | not null |
 | updated_at     | datetime     | not null |
-
