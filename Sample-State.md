@@ -1,53 +1,83 @@
 Sample State
 
-        {
-          entities: {
-            Projects: {
-              1: {
-                id: 1,
-                title: "build the statue of liberty with shrimp",
-                body: "About this project..."
-                pledge: $30000
-                author_id: 11,
-                backers: 12,
-              },
-              2: {
-                id: 2,
-                title: "create a front-end framework that only uses Ruby",
-                body: "About this project..."
-                pledge: $60000000
-                author_id: 25,
-                backers: 45,
-              },
-              3: {
-                id: 3,
-                title: "help me build a real hover board",
-                body: "About this project..."
-                pledge: $260
-                author_id: 25,
-                backers: 16,
-              }
-            },
-            users: {
-              11: {
-                id: 11,
-                creator: "liberty studio",
-              }
-              23: {
-                id: 23,
-                creator: "App Academy Graduates",
-              },
-              25: {
-                id: 25,
-                creator: "Isaac Clarke",
-              }
-            }
+        Sample State
+
+{
+  entities: {
+    projects: {
+      1: {
+        id: 1,
+        title: "Project Title",
+        author_id: 2,
+        category: "Games",
+        money_raised: 9000,
+        main_image_url: "....jpg",
+        extra_image_url: "....jpg",
+        description: "...description",
+        goal: 11000,
+        backers: 121
+      },
+      2: {
+        id: 2,
+        title: "Project Title",
+        author_id: 1,
+        category: "Games",
+        money_raised: 9000,
+        main_image_url: "....jpg",
+        extra_image_url: "....jpg",
+        description: "...description",
+        goal: 110100,
+        backers: 221
+      },
+    },
+    users: {
+      1: {
+        id: 1,
+        username: "username",
+        email: "name@email.com",
+        img_url: "....jpg",
+      }
+      2: {
+        id: 2,
+        username: "username",
+        email: "name@email.com",
+        img_url: "....jpg",
+      },
+      3: {
+        id: 3,
+        username: "author username",
+        email: "name@email.com",
+        img_url: "....jpg",
+      }
+    },
+    rewards: {
+      5: {
+          project_id: 1,
+          amount: 15,
+          reward_title: "...title",
+          reward_description: "...description"
           },
-          ui: {
-            loading: true/false
-          },
-          errors: {
-            login: ["Incorrect username/password combination"],
-            ProjectForm: ["Project title cannot be blank", "Project body cannot be blank", "Project pledge cannot be blank"],
-          },
-        }
+      6: {
+          project_id: 2,
+          amount: 100,
+          reward_title: "...title",
+          reward_description: "...description"
+          }
+    }
+  },
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+    projectForm: ["Must fill out all project details"]
+  },
+  session: {
+    currentUser: {
+        id: 1,
+        username: "username",
+        email: "name@email.com",
+        img_url: "....jpg",
+    }
+  }
+}
