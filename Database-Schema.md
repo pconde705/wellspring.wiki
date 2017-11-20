@@ -50,7 +50,7 @@
 | created_at     | datetime     | not null |
 | updated_at     | datetime     | not null |
 
-## project_backers
+## reward_backers
 | column name   | data type     |details|
 | ------------- |:-------------:| -----:|
 | id            | integer       | not null, primary key | |
