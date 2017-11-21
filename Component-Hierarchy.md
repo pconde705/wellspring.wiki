@@ -18,6 +18,7 @@
 * SessionFormContainer + SessionForm
   * Route: /#/login and /#/signup
   * State: errors.login
+* Components: session
 
 ## Show Page
 * Route: /#/projects/projectId
