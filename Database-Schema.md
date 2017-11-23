@@ -6,7 +6,7 @@
 | id            | integer       | not null, primary key |
 | username      | string        | not null |
 | email         | string        | not null |
-| img_url       | string        | not null |
+| img_url       | string        |  |
 | password_digest| string       | not null |
 | session_token  | string       | not null |
 | created_at     | datetime     | not null |
@@ -18,7 +18,7 @@
 | ------------- |:-------------:| -----:|
 | id            | integer       | not null, primary key | |
 | title      | string        | not null |
-| author_id         | integer        | not null |
+| creator_id         | integer        | not null |
 | category      | string        | not null |
 | main_image_url     | string        | not null |
 | extra_image_url     | string        | not null |
